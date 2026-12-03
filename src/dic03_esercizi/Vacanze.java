@@ -21,23 +21,21 @@ public class Vacanze {
 	
 	public void mostraGiorniVacanze() {
 		
-		if (anniDiServizio < 0) {
+		int indice = anniDiServizio;
+		
+		if (indice < 0) {
 			
 			System.out.println("Anni inseriti non correttamente");
 			
-		}	else {
+		}	else if (indice <= 5) {
 			
-				int indice = anniDiServizio;
-				
-				if (indice > 5) {
-					
-					indice = 6;
-					
-				}
-				
 				System.out.println(giorniVacanze[indice]);
 			
-			}
+			}	else {
+				
+					System.out.println(giorniVacanze[6]);
+				
+				}
 		
 	}
 
