@@ -7,18 +7,19 @@ public class Vacanze {
 	
 	public void setVacanze() {
 		
-		giorniVacanze = new int[4];
+		giorniVacanze = new int[7];
 		
 		giorniVacanze[0] = 10;
 		giorniVacanze[1] = 15;
-		giorniVacanze[2] = 20;
-		giorniVacanze[3] = 25;
+		giorniVacanze[2] = 15;
+		giorniVacanze[3] = 15;
+		giorniVacanze[4] = 20;
+		giorniVacanze[5] = 20;
+		giorniVacanze[6] = 25;
 		
 	}
 	
 	public void mostraGiorniVacanze() {
-		
-		int[] range = {0,3,5};
 		
 		if (anniDiServizio < 0) {
 			
@@ -26,17 +27,12 @@ public class Vacanze {
 			
 		}	else {
 			
-				int indice = 3;
-			
-				for (int i=0;i<3;i++) {
+				int indice = anniDiServizio;
 				
-					if (anniDiServizio<=range[i]) {
+				if (indice > 5) {
 					
-						indice = i;
-						break;
+					indice = 6;
 					
-					}
-				
 				}
 				
 				System.out.println(giorniVacanze[indice]);
