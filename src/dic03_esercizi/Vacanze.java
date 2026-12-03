@@ -18,27 +18,30 @@ public class Vacanze {
 	
 	public void mostraGiorniVacanze() {
 		
+		int[] range = {0,3,5};
+		
 		if (anniDiServizio < 0) {
 			
 			System.out.println("Anni inseriti non correttamente");
 			
-		}	else if (anniDiServizio < 1) {
+		}	else {
 			
-				System.out.println(giorniVacanze[0]);
+				int indice = 3;
 			
-			}	else if (anniDiServizio <= 3) {
-			
-					System.out.println(giorniVacanze[1]);
-			
-				}	else if (anniDiServizio <= 5) {
-			
-						System.out.println(giorniVacanze[2]);
-			
-					}	else {
+				for (int i=0;i<3;i++) {
+				
+					if (anniDiServizio<=range[i]) {
 					
-						System.out.println(giorniVacanze[3]);
+						indice = i;
+						break;
 					
 					}
+				
+				}
+				
+				System.out.println(giorniVacanze[indice]);
+			
+			}
 		
 	}
 
